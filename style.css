@@ -1,0 +1,183 @@
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background:url("https://images2.alphacoders.com/261/26102.jpg");
+    color: #ede5e5;
+
+
+
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:relative;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 200rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #e7efe7;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Highlight Contact Link */
+.contact-link {
+    background-color: #0077b6;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 70px 40px;
+    margin: 30px auto;
+    max-width: 1000px;
+    background: #f6f0f0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Home */
+.home-section {
+    text-align: center;
+}
+
+.home-section span {
+    color: #0077b6;
+}
+
+/* Button */
+.primary-btn {
+    display: inline-block;
+    background-color: #0077b6;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: #005b8a;
+    transform: translateY(-2px);
+}
+
+/* About */
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #0077b6;
+    align-items: center;
+
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-card {
+    background: #0077b6;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+}
+
+/* Contact */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0e3a79;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 50px 20px;
+    }
+}
